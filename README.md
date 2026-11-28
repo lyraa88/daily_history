@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **November 27**에 일어난 주요 사건들
+## 📅 과거 **November 28**에 일어난 주요 사건들
 
 ---
-**43년**
-- 두 번째 삼두정치에게 특별한 권한을 부여하는 티티아법(Lex Titia)이 로마 의회를 통과했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Lex_Titia)
+**587년**
+- 안델로 조약: 부르고뉴의 군트람 왕이 차일드베르 2세를 그의 후계자로 인정합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Treaty_of_Andelot)
 
-**25년**
-- 낙양은 한나라의 광무제에 의해 한나라의 수도로 선포되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Luoyang)
+**936년**
+- Shi Jingtang은 후당의 Fei 황제에 대한 반란을 일으킨 후 Liao의 Taizong 황제에 의해 후금의 첫 번째 황제로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Shi_Jingtang)
 
-**176년**
-- 마르쿠스 아우렐리우스 황제는 그의 아들 콤모두스에게 "임페라토르(Imperator)"라는 칭호를 부여하고 그를 로마 군단의 최고 사령관으로 임명합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Marcus_Aurelius)
+**1443년**
+- 스칸데르베그와 그의 군대는 알바니아 중부에서 크루자를 해방시키고 알바니아 국기를 게양합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Skanderbeg)
 
-**395년**
-- 동방 근위대장 루피누스는 가이나스 휘하의 고트족 용병들에 의해 살해된다.  [Wikipedia](https://en.wikipedia.org/wiki/Rufinus_(consul))
+**1470년**
+- 참파-다이 베트남 전쟁(Champa-Dai Viet War): 다이 비엣(Dai Viet)의 레 탄 통(Le Thanh Tong) 황제가 공식적으로 참파에 대한 공격을 시작합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cham-Vietnamese_War_(1471))
 
-**399년**
-- 전날 교황 시리치우스가 선종한 후 교황 아나스타시우스 1세가 선출됐다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Anastasius_I)
+**1520년**
+- 38일 후, 페르디난드 마젤란이 지휘하는 원정대가 마젤란 해협을 최초로 통과해 태평양으로 진입합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ferdinand_Magellan)
