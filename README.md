@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **November 28**에 일어난 주요 사건들
+## 📅 과거 **November 29**에 일어난 주요 사건들
 
 ---
-**587년**
-- 안델로 조약: 부르고뉴의 군트람 왕이 차일드베르 2세를 그의 후계자로 인정합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Treaty_of_Andelot)
+**528년**
+- 안티오크는 2년 만에 두 번째로 큰 지진을 겪어 수천 명이 죽고 남아 있는 건물도 파괴되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/528_Antioch_earthquake)
 
-**936년**
-- Shi Jingtang은 후당의 Fei 황제에 대한 반란을 일으킨 후 Liao의 Taizong 황제에 의해 후금의 첫 번째 황제로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Shi_Jingtang)
+**561년**
+- 콩피에뉴(Compiègne)에서 클로타르 1세(Chlothar I) 왕이 사망한 후 그의 네 아들 샤리베르 1세(Charibert I), 군트람(Guntram), 시게베르 1세(Sigebert I), 칠페릭 1세(Chilperic I)가 프랑크 왕국을 분할합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Chlothar_I)
 
-**1443년**
-- 스칸데르베그와 그의 군대는 알바니아 중부에서 크루자를 해방시키고 알바니아 국기를 게양합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Skanderbeg)
+**618년**
+- 당나라는 Qianshuiyuan 전투에서 라이벌 Xue Rengao를 상대로 결정적인 승리를 거두었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Tang_dynasty)
 
-**1470년**
-- 참파-다이 베트남 전쟁(Champa-Dai Viet War): 다이 비엣(Dai Viet)의 레 탄 통(Le Thanh Tong) 황제가 공식적으로 참파에 대한 공격을 시작합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cham-Vietnamese_War_(1471))
+**903년**
+- Muhammad ibn Sulayman al-Katib 휘하의 Abbasid 군대는 Hama 전투에서 Qarmatians를 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Abbasid)
 
-**1520년**
-- 38일 후, 페르디난드 마젤란이 지휘하는 원정대가 마젤란 해협을 최초로 통과해 태평양으로 진입합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ferdinand_Magellan)
+**1114년**
+- 대규모 지진이 중동의 십자군 지역에 피해를 입혔습니다.Antioch, Mamistra, Marash 및 Edessa가 충격을 받았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/1114_Marash_earthquake)
