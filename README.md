@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **November 29**에 일어난 주요 사건들
+## 📅 과거 **December 1**에 일어난 주요 사건들
 
 ---
-**528년**
-- 안티오크는 2년 만에 두 번째로 큰 지진을 겪어 수천 명이 죽고 남아 있는 건물도 파괴되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/528_Antioch_earthquake)
+**800년**
+- 바티칸에서 공의회가 소집되어 샤를마뉴는 교황 레오 3세에 대한 고발을 재판하게 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Apostolic_Palace)
 
-**561년**
-- 콩피에뉴(Compiègne)에서 클로타르 1세(Chlothar I) 왕이 사망한 후 그의 네 아들 샤리베르 1세(Charibert I), 군트람(Guntram), 시게베르 1세(Sigebert I), 칠페릭 1세(Chilperic I)가 프랑크 왕국을 분할합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Chlothar_I)
+**1420년**
+- 영국의 헨리 5세는 장인인 프랑스의 샤를 6세와 함께 파리에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_V_of_England)
 
-**618년**
-- 당나라는 Qianshuiyuan 전투에서 라이벌 Xue Rengao를 상대로 결정적인 승리를 거두었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Tang_dynasty)
+**1577년**
+- 영국 궁정인 크리스토퍼 해튼(Christopher Hatton)과 토마스 헤니지(Thomas Heneage)는 엘리자베스 1세 여왕으로부터 기사 작위를 받았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Christopher_Hatton)
 
-**903년**
-- Muhammad ibn Sulayman al-Katib 휘하의 Abbasid 군대는 Hama 전투에서 Qarmatians를 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Abbasid)
+**1640년**
+- 이베리아 연합의 종말: 포르투갈은 포르투갈의 주앙 4세로 칭송받으며 59년간의 포르투갈과 스페인 왕실의 개인적 연합과 필리핀 왕조의 통치를 끝냈습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Iberian_Union)
 
-**1114년**
-- 대규모 지진이 중동의 십자군 지역에 피해를 입혔습니다.Antioch, Mamistra, Marash 및 Edessa가 충격을 받았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/1114_Marash_earthquake)
+**1662년**
+- 일기작가 존 에블린(John Evelyn)은 찰스 2세와 캐서린 여왕이 지켜보는 가운데 런던 세인트 제임스 파크의 얼어붙은 호수에서 스케이트를 타는 것을 기록합니다.  [Wikipedia](https://en.wikipedia.org/wiki/John_Evelyn)
