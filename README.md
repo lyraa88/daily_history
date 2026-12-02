@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 1**에 일어난 주요 사건들
+## 📅 과거 **December 2**에 일어난 주요 사건들
 
 ---
-**800년**
-- 바티칸에서 공의회가 소집되어 샤를마뉴는 교황 레오 3세에 대한 고발을 재판하게 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Apostolic_Palace)
+**1244년**
+- 교황 인노켄티우스 4세가 제1차 리옹 공의회를 위해 리옹에 도착합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Innocent_IV)
 
-**1420년**
-- 영국의 헨리 5세는 장인인 프랑스의 샤를 6세와 함께 파리에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_V_of_England)
+**1409년**
+- 라이프치히 대학교 개교.  [Wikipedia](https://en.wikipedia.org/wiki/University_of_Leipzig)
 
-**1577년**
-- 영국 궁정인 크리스토퍼 해튼(Christopher Hatton)과 토마스 헤니지(Thomas Heneage)는 엘리자베스 1세 여왕으로부터 기사 작위를 받았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Christopher_Hatton)
+**1697년**
+- 런던 대화재 이후 크리스토퍼 렌 경의 설계에 따라 재건된 세인트 폴 대성당이 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/St_Paul's_Cathedral)
 
-**1640년**
-- 이베리아 연합의 종말: 포르투갈은 포르투갈의 주앙 4세로 칭송받으며 59년간의 포르투갈과 스페인 왕실의 개인적 연합과 필리핀 왕조의 통치를 끝냈습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Iberian_Union)
+**1763년**
+- 나중에 미국이 될 최초의 회당인 로드아일랜드주 뉴포트의 투로 회당 봉헌.  [Wikipedia](https://en.wikipedia.org/wiki/Touro_Synagogue)
 
-**1662년**
-- 일기작가 존 에블린(John Evelyn)은 찰스 2세와 캐서린 여왕이 지켜보는 가운데 런던 세인트 제임스 파크의 얼어붙은 호수에서 스케이트를 타는 것을 기록합니다.  [Wikipedia](https://en.wikipedia.org/wiki/John_Evelyn)
+**1766년**
+- 스웨덴 의회는 스웨덴 언론의 자유법을 승인하고 이를 기본법으로 시행하여 세계 최초로 언론의 자유를 보장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act)
