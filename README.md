@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 2**에 일어난 주요 사건들
+## 📅 과거 **December 3**에 일어난 주요 사건들
 
 ---
-**1244년**
-- 교황 인노켄티우스 4세가 제1차 리옹 공의회를 위해 리옹에 도착합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Innocent_IV)
+**915년**
+- 교황 요한 10세는 이탈리아의 베렝가리오 1세를 신성 로마 황제로 즉위시켰다(아마도).  [Wikipedia](https://en.wikipedia.org/wiki/Pope_John_X)
 
-**1409년**
-- 라이프치히 대학교 개교.  [Wikipedia](https://en.wikipedia.org/wiki/University_of_Leipzig)
+**1533년**
+- 이반 4세는 세 살 때 아버지 바실리 3세의 뒤를 이어 모스크바 대공이 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ivan_the_Terrible)
 
-**1697년**
-- 런던 대화재 이후 크리스토퍼 렌 경의 설계에 따라 재건된 세인트 폴 대성당이 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/St_Paul's_Cathedral)
+**1775년**
+- 미국 혁명: USS Alfred는 대륙 연합 깃발("성조기"의 전신)을 게양한 최초의 선박이 되었습니다.깃발은 John Paul Jones가 게양합니다.  [Wikipedia](https://en.wikipedia.org/wiki/American_Revolution)
 
-**1763년**
-- 나중에 미국이 될 최초의 회당인 로드아일랜드주 뉴포트의 투로 회당 봉헌.  [Wikipedia](https://en.wikipedia.org/wiki/Touro_Synagogue)
+**1799년**
+- 제2차 연합 전쟁: 비슬로흐 전투: 오스트리아 중위 원수 안톤 슈타라이가 비슬로흐에서 프랑스군을 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/War_of_the_Second_Coalition)
 
-**1766년**
-- 스웨덴 의회는 스웨덴 언론의 자유법을 승인하고 이를 기본법으로 시행하여 세계 최초로 언론의 자유를 보장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act)
+**1800년**
+- 제2차 연합 전쟁: 호엔린덴 전투: 프랑스 장군 장 빅터 마리 모로(Jean Victor Marie Moreau)가 뮌헨 근처에서 오스트리아의 존 대공을 결정적으로 격파했습니다.마렝고(Marengo)에서 제1영사 나폴레옹 보나파르트(Napoleon Bonaparte)의 초기 승리와 함께, 이는 오스트리아군이 휴전 협정에 서명하고 전쟁을 종식시키도록 강요할 것입니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Hohenlinden)
