@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 5**에 일어난 주요 사건들
+## 📅 과거 **December 6**에 일어난 주요 사건들
 
 ---
-**63 BC년**
-- Cicero는 Catiline Orations의 네 번째이자 마지막 연설을 제공합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cicero)
+**1060년**
+- 벨라 1세가 헝가리의 왕으로 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Béla_I_of_Hungary)
 
-**633년**
-- 세비야의 이시도르가 주재하는 제4차 톨레도 공의회가 열립니다.  [Wikipedia](https://en.wikipedia.org/wiki/Fourth_Council_of_Toledo)
+**1240년**
+- 몽골의 Rus 침공: Voivode Dmytro가 방어한 키예프는 Batu Khan이 이끄는 몽골에 함락됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Mongol_invasion_of_Rus')
 
-**1033년**
-- 요르단 리프트 밸리 지진은 레반트 전역의 여러 도시를 파괴하고 쓰나미를 일으키고 많은 사람을 죽였습니다.  [Wikipedia](https://en.wikipedia.org/wiki/1033_Jordan_Rift_Valley_earthquake)
+**1492년**
+- 크리스토퍼 콜럼버스는 쿠바 섬(일본으로 착각함)을 금으로 탐험한 후 히스파니올라라는 섬에 도착합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cuba)
 
-**1082년**
-- 바르셀로나 백작 라몬 베렝게르 2세는 그의 동생인 베렝게르 라몬 2세에 의해 암살되었을 가능성이 높습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ramon_Berenguer_II,_Count_of_Barcelona)
+**1534년**
+- 에콰도르의 키토시는 Sebastián de Belalcázar가 이끄는 스페인 정착민에 의해 설립되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Quito)
 
-**1408년**
-- 모스크바 공국을 다시 정복하려고 하는 골든 호드의 에미르 에디구(Emir Edigu)는 모스크바에 도착하여 도시 주변 지역을 불태웠지만 도시 자체를 점령하는 데 실패했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Grand_Principality_of_Moscow)
+**1648년**
+- 프라이드 숙청(Pride's Purge)은 고등법원이 국왕을 재판에 회부할 수 있도록 의회에서 왕실주의 동조자들을 제거합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pride's_Purge)
