@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 6**에 일어난 주요 사건들
+## 📅 과거 **December 8**에 일어난 주요 사건들
 
 ---
-**1060년**
-- 벨라 1세가 헝가리의 왕으로 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Béla_I_of_Hungary)
+**395년**
+- 나중에 Yan은 Canhe Slope 전투에서 전 가신이었던 Northern Wei에게 패배했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Later_Yan)
 
-**1240년**
-- 몽골의 Rus 침공: Voivode Dmytro가 방어한 키예프는 Batu Khan이 이끄는 몽골에 함락됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Mongol_invasion_of_Rus')
+**757년**
+- 시인 두보(Du Fu)는 안록산 반란(An Lushan Rebellion) 동안 도시를 탈출한 후 현종 황제의 궁정의 일원으로 장안으로 돌아옵니다.  [Wikipedia](https://en.wikipedia.org/wiki/Du_Fu)
 
-**1492년**
-- 크리스토퍼 콜럼버스는 쿠바 섬(일본으로 착각함)을 금으로 탐험한 후 히스파니올라라는 섬에 도착합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cuba)
+**877년**
+- 말더듬이 루이(대머리 샤를의 아들)가 콩피에뉴에서 서프랑크 왕국의 왕으로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Louis_the_Stammerer)
 
-**1534년**
-- 에콰도르의 키토시는 Sebastián de Belalcázar가 이끄는 스페인 정착민에 의해 설립되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Quito)
+**1504년**
+- Ahmad ibn Abi Jum'ah는 Oran fatwa를 저술하여 스페인에서 강제로 개종한 무슬림에 대한 이슬람법 요건의 완화를 주장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum'ah)
 
-**1648년**
-- 프라이드 숙청(Pride's Purge)은 고등법원이 국왕을 재판에 회부할 수 있도록 의회에서 왕실주의 동조자들을 제거합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pride's_Purge)
+**1660년**
+- 여성(마가렛 휴즈 또는 앤 마샬)이 셰익스피어의 희곡 오델로 제작에서 데스데모나 역으로 처음으로 영국 공개 무대에 등장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Margaret_Hughes)
