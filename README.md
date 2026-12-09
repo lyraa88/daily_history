@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 8**에 일어난 주요 사건들
+## 📅 과거 **December 9**에 일어난 주요 사건들
 
 ---
-**395년**
-- 나중에 Yan은 Canhe Slope 전투에서 전 가신이었던 Northern Wei에게 패배했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Later_Yan)
+**536년**
+- 고딕 전쟁: 비잔틴 장군 벨리사리우스가 아무런 저항 없이 로마에 입성합니다.고딕 수비대는 수도를 탈출합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Gothic_War_(535-554))
 
-**757년**
-- 시인 두보(Du Fu)는 안록산 반란(An Lushan Rebellion) 동안 도시를 탈출한 후 현종 황제의 궁정의 일원으로 장안으로 돌아옵니다.  [Wikipedia](https://en.wikipedia.org/wiki/Du_Fu)
+**730년**
+- 마르즈 아르다빌 전투: 하자르족은 우마이야 군대를 전멸시키고 그 사령관인 알 자르라 이븐 압달라 알 하카미를 죽였습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Marj_Ardabil)
 
-**877년**
-- 말더듬이 루이(대머리 샤를의 아들)가 콩피에뉴에서 서프랑크 왕국의 왕으로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Louis_the_Stammerer)
+**1432년**
+- Švitrigaila 군대와 Sigismund Kęstutaitis 군대 간의 첫 번째 전투는 Oszmiana(Ashmyany) 마을 근처에서 벌어져 리투아니아 내전의 가장 활발한 단계를 시작했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Švitrigaila)
 
-**1504년**
-- Ahmad ibn Abi Jum'ah는 Oran fatwa를 저술하여 스페인에서 강제로 개종한 무슬림에 대한 이슬람법 요건의 완화를 주장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum'ah)
+**1531년**
+- 과달루페의 성모는 멕시코 시티의 테페약에서 후안 디에고에게 처음으로 나타납니다.  [Wikipedia](https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)
 
-**1660년**
-- 여성(마가렛 휴즈 또는 앤 마샬)이 셰익스피어의 희곡 오델로 제작에서 데스데모나 역으로 처음으로 영국 공개 무대에 등장합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Margaret_Hughes)
+**1636년**
+- 홍태지가 이끄는 중국 청나라가 조선을 침략한다.  [Wikipedia](https://en.wikipedia.org/wiki/Qing_dynasty)
