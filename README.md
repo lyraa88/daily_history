@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 10**에 일어난 주요 사건들
+## 📅 과거 **December 11**에 일어난 주요 사건들
 
 ---
-**1317년**
-- 뉘셰핑 연회: 스웨덴의 왕 비르거(Birger)는 자신의 두 형제인 발데마르(Valdemar) 공작과 에릭(Erik) 공작을 배반적으로 붙잡고 뉘셰핑 성 지하 감옥에서 굶어 죽습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Nyköping_Banquet)
+**220년**
+- 한나라 황제 헌제는 조조의 아들 조비에 의해 강제로 왕위를 물러나고 한나라가 멸망한다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_Xian_of_Han)
 
-**1508년**
-- 캉브레 동맹은 교황 율리우스 2세, 프랑스의 루이 12세, 신성로마제국의 막시밀리안 1세, 아라곤의 페르난도 2세가 베네치아에 대항하기 위해 결성한 동맹이다.  [Wikipedia](https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai)
+**361년**
+- 율리아누스는 유일한 로마 황제로서 콘스탄티노플에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Julian_(emperor))
 
-**1520년**
-- 마틴 루터가 비텐베르크의 엘스터 문 밖에서 교황 교서 Exsurge Domine 사본을 불태우고 있습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Martin_Luther)
+**861년**
+- 알 문타시르(al-Muntasir)를 왕위에 올린 터키 경비병에 의해 아바스 왕조 칼리프 알 무타와킬(al-Mutawakkil)이 암살되고 "사마라의 무정부 상태"가 시작됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Abbasid)
 
-**1541년**
-- Thomas Culpeper와 Francis Dereham은 영국 여왕이자 Henry VIII의 아내인 Catherine Howard와 불륜을 저지른 혐의로 처형됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Thomas_Culpeper)
+**969년**
+- 비잔틴 황제 니케포로스 2세 포카스(Nikephoros II Phokas)는 그의 아내 테오파노(Theophano)와 그녀의 애인이던 요한네스 1세 치미스케스(John I Tzimiskes)에 의해 암살됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Emperor)
 
-**1652년**
-- Dungeness 전투에서 패배하면 영연방은 해군을 개혁하게 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Dungeness)
+**1041년**
+- 비잔틴 제국의 조에 황후의 양자인 미카엘 5세가 동로마 제국의 황제로 선포되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Michael_V_Kalaphates)
