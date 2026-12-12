@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 11**에 일어난 주요 사건들
+## 📅 과거 **December 12**에 일어난 주요 사건들
 
 ---
-**220년**
-- 한나라 황제 헌제는 조조의 아들 조비에 의해 강제로 왕위를 물러나고 한나라가 멸망한다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_Xian_of_Han)
+**627년**
+- 니네베 전투: 헤라클리우스 황제 휘하의 비잔틴 군대가 라자드 장군이 지휘하는 호스로 2세 황제의 페르시아 군대를 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627))
 
-**361년**
-- 율리아누스는 유일한 로마 황제로서 콘스탄티노플에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Julian_(emperor))
+**1388년**
+- Enghien의 Maria는 Argos와 Nauplia의 영주권을 베니스 공화국에 판매합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Maria_of_Enghien,_Lady_of_Argos_and_Nauplia)
 
-**861년**
-- 알 문타시르(al-Muntasir)를 왕위에 올린 터키 경비병에 의해 아바스 왕조 칼리프 알 무타와킬(al-Mutawakkil)이 암살되고 "사마라의 무정부 상태"가 시작됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Abbasid)
+**1787년**
+- 펜실베니아는 미국 헌법을 비준한 두 번째 주가 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pennsylvania)
 
-**969년**
-- 비잔틴 황제 니케포로스 2세 포카스(Nikephoros II Phokas)는 그의 아내 테오파노(Theophano)와 그녀의 애인이던 요한네스 1세 치미스케스(John I Tzimiskes)에 의해 암살됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Emperor)
+**1862년**
+- 미국 남북 전쟁: USS Cairo가 Yazoo 강에서 침몰했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/American_Civil_War)
 
-**1041년**
-- 비잔틴 제국의 조에 황후의 양자인 미카엘 5세가 동로마 제국의 황제로 선포되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Michael_V_Kalaphates)
+**1866년**
+- 오크스(Oaks) 폭발: 영국에서 발생한 최악의 광산 재해로 361명의 광부와 구조대원이 사망했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Oaks_explosion)
