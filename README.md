@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 12**에 일어난 주요 사건들
+## 📅 과거 **December 13**에 일어난 주요 사건들
 
 ---
-**627년**
-- 니네베 전투: 헤라클리우스 황제 휘하의 비잔틴 군대가 라자드 장군이 지휘하는 호스로 2세 황제의 페르시아 군대를 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627))
+**1076년**
+- 살레르노시는 Robert Guiscard에게 항복합니다.기술프 공작은 이듬해 5월까지 성채에서 저항을 계속했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Salerno)
 
-**1388년**
-- Enghien의 Maria는 Argos와 Nauplia의 영주권을 베니스 공화국에 판매합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Maria_of_Enghien,_Lady_of_Argos_and_Nauplia)
+**1294년**
+- 성 셀레스틴 5세는 불과 5개월 만에 교황직을 사임하고 금욕적인 은둔자로서의 전생으로 돌아갔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Celestine_V)
 
-**1787년**
-- 펜실베니아는 미국 헌법을 비준한 두 번째 주가 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pennsylvania)
+**1545년**
+- 트렌트 공의회는 반종교개혁의 구체화로 시작됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Council_of_Trent)
 
-**1862년**
-- 미국 남북 전쟁: USS Cairo가 Yazoo 강에서 침몰했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/American_Civil_War)
+**1577년**
+- 프랜시스 드레이크 경은 세계 일주 항해를 위해 영국 플리머스에서 출항합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Francis_Drake)
 
-**1866년**
-- 오크스(Oaks) 폭발: 영국에서 발생한 최악의 광산 재해로 361명의 광부와 구조대원이 사망했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Oaks_explosion)
+**1623년**
+- 플리머스 식민지는 미국 식민지에서 12명의 배심원에 의한 재판 시스템을 확립했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Plymouth_Colony)
