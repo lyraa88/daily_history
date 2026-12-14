@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 13**에 일어난 주요 사건들
+## 📅 과거 **December 14**에 일어난 주요 사건들
 
 ---
-**1076년**
-- 살레르노시는 Robert Guiscard에게 항복합니다.기술프 공작은 이듬해 5월까지 성채에서 저항을 계속했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Salerno)
+**557년**
+- 콘스탄티노플은 지진으로 심각한 피해를 입었고, 이로 인해 아야 소피아 대성당의 돔이 금이 갔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Constantinople)
 
-**1294년**
-- 성 셀레스틴 5세는 불과 5개월 만에 교황직을 사임하고 금욕적인 은둔자로서의 전생으로 돌아갔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Celestine_V)
+**835년**
+- 단이슬 사건: 당나라 문종(文宗)이 당나라 조정의 권세 있는 내시들을 죽이려고 모의하지만 그 음모는 좌절된다.  [Wikipedia](https://en.wikipedia.org/wiki/Sweet_Dew_Incident)
 
-**1545년**
-- 트렌트 공의회는 반종교개혁의 구체화로 시작됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Council_of_Trent)
+**872년**
+- 하드리아누스 2세가 사망한 후 교황 요한 8세가 선출되었다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_John_VIII)
 
-**1577년**
-- 프랜시스 드레이크 경은 세계 일주 항해를 위해 영국 플리머스에서 출항합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Francis_Drake)
+**1287년**
+- 세인트 루시아의 홍수: 네덜란드의 Zuiderzee 방파제가 무너져 50,000명 이상이 사망했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/St._Lucia's_flood)
 
-**1623년**
-- 플리머스 식민지는 미국 식민지에서 12명의 배심원에 의한 재판 시스템을 확립했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Plymouth_Colony)
+**1542년**
+- 메리 스튜어트 공주는 아버지 제임스 5세가 사망한 지 일주일 만에 스코틀랜드의 여왕이 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots)
