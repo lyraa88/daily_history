@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 14**에 일어난 주요 사건들
+## 📅 과거 **December 15**에 일어난 주요 사건들
 
 ---
-**557년**
-- 콘스탄티노플은 지진으로 심각한 피해를 입었고, 이로 인해 아야 소피아 대성당의 돔이 금이 갔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Constantinople)
+**533년**
+- 반달족 전쟁: 트리카마룸 전투에서 비잔틴 장군 벨리사리우스가 겔리머 왕이 지휘하는 반달족을 물리쳤습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vandalic_War)
 
-**835년**
-- 단이슬 사건: 당나라 문종(文宗)이 당나라 조정의 권세 있는 내시들을 죽이려고 모의하지만 그 음모는 좌절된다.  [Wikipedia](https://en.wikipedia.org/wiki/Sweet_Dew_Incident)
+**687년**
+- 교황 세르지오 1세는 대립교황인 파스칼과 테오도르 사이의 타협으로 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Sergius_I)
 
-**872년**
-- 하드리아누스 2세가 사망한 후 교황 요한 8세가 선출되었다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_John_VIII)
+**1025년**
+- 콘스탄티누스 8세는 공동 황제가 된 지 63년 만에 비잔틴 제국의 단독 황제가 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Constantine_VIII)
 
-**1287년**
-- 세인트 루시아의 홍수: 네덜란드의 Zuiderzee 방파제가 무너져 50,000명 이상이 사망했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/St._Lucia's_flood)
+**1161년**
+- 진송 전쟁: 채석 전투에서 군대가 패한 후, 군 장교들이 진 왕조의 만엄량 황제에 대항하여 음모를 꾸미고 그의 진영에서 황제를 암살합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Jin-Song_wars)
 
-**1542년**
-- 메리 스튜어트 공주는 아버지 제임스 5세가 사망한 지 일주일 만에 스코틀랜드의 여왕이 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots)
+**1167년**
+- 시칠리아 총리 스테판 뒤 페르셰(Stephen du Perche)는 반란을 막기 위해 왕실을 메시나로 옮깁니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kingdom_of_Sicily_(Medieval_and_Early_Modern))
