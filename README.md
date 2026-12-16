@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 15**에 일어난 주요 사건들
+## 📅 과거 **December 16**에 일어난 주요 사건들
 
 ---
 **533년**
-- 반달족 전쟁: 트리카마룸 전투에서 비잔틴 장군 벨리사리우스가 겔리머 왕이 지휘하는 반달족을 물리쳤습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vandalic_War)
+- 모든 로마 법학자들의 법률을 모아놓은 방대한 모음집인 다이제스트(The Digest)가 법학 학교를 위한 새로운 공식 법률 교과서인 연구소(The Institutes)와 함께 발행되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Digest_(Roman_law))
 
-**687년**
-- 교황 세르지오 1세는 대립교황인 파스칼과 테오도르 사이의 타협으로 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Sergius_I)
+**714년**
+- 메로빙거 궁전의 시장이었던 헤르스탈의 페핀이 주피유(지금의 벨기에)에서 사망합니다.그는 그의 어린 손자 Theudoald가 계승했으며 그의 미망인 Plectrude는 프랑크 왕국에서 실제 권력을 보유하고 있습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pepin_of_Herstal)
 
-**1025년**
-- 콘스탄티누스 8세는 공동 황제가 된 지 63년 만에 비잔틴 제국의 단독 황제가 됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Constantine_VIII)
+**755년**
+- 안녹산은 연경에서 양궈종(楊國忠)에게 반란을 일으키고, 중국 당나라 시대에 안녹산의 난을 일으켰다.  [Wikipedia](https://en.wikipedia.org/wiki/An_Lushan)
 
-**1161년**
-- 진송 전쟁: 채석 전투에서 군대가 패한 후, 군 장교들이 진 왕조의 만엄량 황제에 대항하여 음모를 꾸미고 그의 진영에서 황제를 암살합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Jin-Song_wars)
+**1431년**
+- 백년전쟁: 영국의 헨리 6세가 파리 노트르담에서 프랑스 왕으로 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Hundred_Years'_War)
 
-**1167년**
-- 시칠리아 총리 스테판 뒤 페르셰(Stephen du Perche)는 반란을 막기 위해 왕실을 메시나로 옮깁니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kingdom_of_Sicily_(Medieval_and_Early_Modern))
+**1497년**
+- 바스코 다 가마(Vasco da Gama)는 바르톨로메우 디아스(Bartolomeu Dias)가 이전에 포르투갈로 돌아섰던 곳인 아프리카 남단의 대물강(Great Fish River)을 통과합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vasco_da_Gama)
