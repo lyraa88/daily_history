@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 16**에 일어난 주요 사건들
+## 📅 과거 **December 17**에 일어난 주요 사건들
 
 ---
-**533년**
-- 모든 로마 법학자들의 법률을 모아놓은 방대한 모음집인 다이제스트(The Digest)가 법학 학교를 위한 새로운 공식 법률 교과서인 연구소(The Institutes)와 함께 발행되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Digest_(Roman_law))
+**497 BC년**
+- 최초의 Saturnalia 축제는 고대 로마에서 거행되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Saturnalia)
 
-**714년**
-- 메로빙거 궁전의 시장이었던 헤르스탈의 페핀이 주피유(지금의 벨기에)에서 사망합니다.그는 그의 어린 손자 Theudoald가 계승했으며 그의 미망인 Plectrude는 프랑크 왕국에서 실제 권력을 보유하고 있습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pepin_of_Herstal)
+**546년**
+- 로마 공성전: 토틸라 왕 휘하의 동고트족은 동로마 수비대에게 뇌물을 주어 도시를 약탈했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Sack_of_Rome_(546))
 
-**755년**
-- 안녹산은 연경에서 양궈종(楊國忠)에게 반란을 일으키고, 중국 당나라 시대에 안녹산의 난을 일으켰다.  [Wikipedia](https://en.wikipedia.org/wiki/An_Lushan)
+**920년**
+- 로마노스 1세 레카페노스는 미성년자인 콘스탄티누스 7세의 공동 황제로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Romanos_I_Lekapenos)
 
-**1431년**
-- 백년전쟁: 영국의 헨리 6세가 파리 노트르담에서 프랑스 왕으로 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Hundred_Years'_War)
+**942년**
+- 노르망디 백작 윌리엄 롱소드 암살.  [Wikipedia](https://en.wikipedia.org/wiki/William_Longsword)
 
-**1497년**
-- 바스코 다 가마(Vasco da Gama)는 바르톨로메우 디아스(Bartolomeu Dias)가 이전에 포르투갈로 돌아섰던 곳인 아프리카 남단의 대물강(Great Fish River)을 통과합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vasco_da_Gama)
+**1297년**
+- Pagan의 Kyawswa 왕은 Myinsaing 세 형제에 의해 전복되어 사실상 Pagan 왕국의 종말을 알립니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kyawswa_of_Pagan)
