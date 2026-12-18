@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 17**에 일어난 주요 사건들
+## 📅 과거 **December 18**에 일어난 주요 사건들
 
 ---
-**497 BC년**
-- 최초의 Saturnalia 축제는 고대 로마에서 거행되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Saturnalia)
+**1118년**
+- 사라고사는 알모라비드 출신의 아라곤 왕 알폰소 1세에 의해 정복되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Zaragoza)
 
-**546년**
-- 로마 공성전: 토틸라 왕 휘하의 동고트족은 동로마 수비대에게 뇌물을 주어 도시를 약탈했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Sack_of_Rome_(546))
+**1271년**
+- 쿠빌라이 칸은 자신의 제국 이름을 "원"(元 yuan)으로 바꾸며 공식적으로 몽골과 중국의 원 왕조가 시작되었음을 알립니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kublai_Khan)
 
-**920년**
-- 로마노스 1세 레카페노스는 미성년자인 콘스탄티누스 7세의 공동 황제로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Romanos_I_Lekapenos)
+**1499년**
+- 스페인의 무슬림 강제 개종에 대한 대응으로 알푸하라스에서 반란이 일어납니다.  [Wikipedia](https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1499-1501))
 
-**942년**
-- 노르망디 백작 윌리엄 롱소드 암살.  [Wikipedia](https://en.wikipedia.org/wiki/William_Longsword)
+**1622년**
+- 포르투갈군은 현재 앙골라의 음붐비 전투에서 콩고 왕국을 상대로 군사적 승리를 거두었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Portuguese_Empire)
 
-**1297년**
-- Pagan의 Kyawswa 왕은 Myinsaing 세 형제에 의해 전복되어 사실상 Pagan 왕국의 종말을 알립니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kyawswa_of_Pagan)
+**1655년**
+- 화이트홀 회의는 1290년 추방 칙령 이후 유대인들이 영국에 다시 입국하는 것을 금지하는 법이 없다는 결정으로 끝났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Whitehall_Conference)
