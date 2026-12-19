@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 18**에 일어난 주요 사건들
+## 📅 과거 **December 19**에 일어난 주요 사건들
 
 ---
-**1118년**
-- 사라고사는 알모라비드 출신의 아라곤 왕 알폰소 1세에 의해 정복되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Zaragoza)
+**653년**
+- 단신론을 반대했다는 이유로 로마에서 비잔틴 당국에 의해 납치된 교황 마르틴 1세는 콘스탄티노플에서 재판을 받습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Martin_I)
 
-**1271년**
-- 쿠빌라이 칸은 자신의 제국 이름을 "원"(元 yuan)으로 바꾸며 공식적으로 몽골과 중국의 원 왕조가 시작되었음을 알립니다.  [Wikipedia](https://en.wikipedia.org/wiki/Kublai_Khan)
+**1154년**
+- 영국의 헨리 2세가 웨스트민스터 사원에서 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_II_of_England)
 
-**1499년**
-- 스페인의 무슬림 강제 개종에 대한 대응으로 알푸하라스에서 반란이 일어납니다.  [Wikipedia](https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1499-1501))
+**1187년**
+- 교황 클레멘스 3세가 선출됨.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Clement_III)
 
-**1622년**
-- 포르투갈군은 현재 앙골라의 음붐비 전투에서 콩고 왕국을 상대로 군사적 승리를 거두었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Portuguese_Empire)
+**1490년**
+- 브르타뉴 공작부인 안은 신성로마제국 황제 막시밀리안 1세와 대리결혼했다.  [Wikipedia](https://en.wikipedia.org/wiki/Anne_of_Brittany)
 
-**1655년**
-- 화이트홀 회의는 1290년 추방 칙령 이후 유대인들이 영국에 다시 입국하는 것을 금지하는 법이 없다는 결정으로 끝났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Whitehall_Conference)
+**1562년**
+- 드뢰 전투(Battle of Dreux)는 프랑스 종교 전쟁 중에 일어났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Dreux)
