@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 19**에 일어난 주요 사건들
+## 📅 과거 **December 20**에 일어난 주요 사건들
 
 ---
-**653년**
-- 단신론을 반대했다는 이유로 로마에서 비잔틴 당국에 의해 납치된 교황 마르틴 1세는 콘스탄티노플에서 재판을 받습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Martin_I)
+**69년**
+- 안토니우스 프리무스는 네로의 전 장군 베스파시아누스의 황제 자리를 차지하기 위해 로마에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Antonius_Primus)
 
-**1154년**
-- 영국의 헨리 2세가 웨스트민스터 사원에서 즉위합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_II_of_England)
+**944년**
+- 비잔틴 황제 로마노스 1세 레카페노스는 그의 두 아들에 의해 체포되어 강제로 퇴위되고 남은 생애 동안 수도사로 살았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Emperor)
 
-**1187년**
-- 교황 클레멘스 3세가 선출됨.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Clement_III)
+**1046년**
+- 황제 헨리 3세는 교황권에 대한 다양한 주장자들 사이를 중재하기 위해 수트리 대회를 소집했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_Henry_III)
 
-**1490년**
-- 브르타뉴 공작부인 안은 신성로마제국 황제 막시밀리안 1세와 대리결혼했다.  [Wikipedia](https://en.wikipedia.org/wiki/Anne_of_Brittany)
+**1192년**
+- 영국의 리처드 1세는 제3차 십자군 전쟁이 끝난 후 영국으로 돌아가는 길에 오스트리아의 레오폴트 5세에게 붙잡혀 투옥되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Richard_I_of_England)
 
-**1562년**
-- 드뢰 전투(Battle of Dreux)는 프랑스 종교 전쟁 중에 일어났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Dreux)
+**1334년**
+- 시토회 수도사인 자크 푸르니에 추기경이 베네딕토 12세 교황으로 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church))
