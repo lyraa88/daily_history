@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 20**에 일어난 주요 사건들
+## 📅 과거 **December 21**에 일어난 주요 사건들
 
 ---
 **69년**
-- 안토니우스 프리무스는 네로의 전 장군 베스파시아누스의 황제 자리를 차지하기 위해 로마에 입성합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Antonius_Primus)
+- 로마 원로원은 베스파시아누스를 네 황제의 해의 마지막 황제로 선포했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Roman_Senate)
 
-**944년**
-- 비잔틴 황제 로마노스 1세 레카페노스는 그의 두 아들에 의해 체포되어 강제로 퇴위되고 남은 생애 동안 수도사로 살았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Emperor)
+**1124년**
+- 교황 호노리우스 2세가 논란의 여지가 있는 교황 당선자 셀레스티노 2세의 폐위 이후 선출되어 축성되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Honorius_II)
 
-**1046년**
-- 황제 헨리 3세는 교황권에 대한 다양한 주장자들 사이를 중재하기 위해 수트리 대회를 소집했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_Henry_III)
+**1140년**
+- 몇 주간의 포위 공격 끝에 Weinsberg 시와 성은 독일의 Conrad III에게 항복했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Siege_of_Weinsberg)
 
-**1192년**
-- 영국의 리처드 1세는 제3차 십자군 전쟁이 끝난 후 영국으로 돌아가는 길에 오스트리아의 레오폴트 5세에게 붙잡혀 투옥되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Richard_I_of_England)
+**1237년**
+- 랴잔시는 바투칸의 몽골군에 의해 약탈당했다.  [Wikipedia](https://en.wikipedia.org/wiki/Ryazan)
 
-**1334년**
-- 시토회 수도사인 자크 푸르니에 추기경이 베네딕토 12세 교황으로 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church))
+**1361년**
+- 리누에사 전투는 그라나다 토후국 군대와 카스티야 왕국 및 하엔 왕국 연합군 사이의 스페인 재정복 과정에서 벌어져 카스티야가 승리한 전투입니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Linuesa)
