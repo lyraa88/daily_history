@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 21**에 일어난 주요 사건들
+## 📅 과거 **December 22**에 일어난 주요 사건들
 
 ---
 **69년**
-- 로마 원로원은 베스파시아누스를 네 황제의 해의 마지막 황제로 선포했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Roman_Senate)
+- 베스파시아누스는 로마의 황제로 선포됩니다.그의 전임자인 비텔리우스(Vitellius)는 퇴위를 시도했으나 게모니아 계단에서 체포되어 살해되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vespasian)
 
-**1124년**
-- 교황 호노리우스 2세가 논란의 여지가 있는 교황 당선자 셀레스티노 2세의 폐위 이후 선출되어 축성되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Honorius_II)
+**401년**
+- 교황 인노켄티우스 1세가 선출되었으며, 아버지의 뒤를 이어 교황직을 맡은 유일한 교황이 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Innocent_I)
 
-**1140년**
-- 몇 주간의 포위 공격 끝에 Weinsberg 시와 성은 독일의 Conrad III에게 항복했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Siege_of_Weinsberg)
+**856년**
+- 담간(Damghan) 지진: 페르시아 도시 담간(Damghan) 근처에서 발생한 지진으로 약 20만 명이 사망했으며, 이는 기록된 역사상 6번째로 치명적인 지진입니다.  [Wikipedia](https://en.wikipedia.org/wiki/856_Damghan_earthquake)
 
-**1237년**
-- 랴잔시는 바투칸의 몽골군에 의해 약탈당했다.  [Wikipedia](https://en.wikipedia.org/wiki/Ryazan)
+**880년**
+- 당 왕조의 동부 수도인 낙양은 시종 황제 통치 기간에 반군 지도자 황초에 의해 점령되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Luoyang)
 
-**1361년**
-- 리누에사 전투는 그라나다 토후국 군대와 카스티야 왕국 및 하엔 왕국 연합군 사이의 스페인 재정복 과정에서 벌어져 카스티야가 승리한 전투입니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Linuesa)
+**1135년**
+- 영국 왕 헨리 1세가 사망한 지 3주 후, 블루아의 스티븐이 왕위를 차지하고 개인적으로 영국 왕으로 즉위하면서 영국의 무정부 상태가 시작되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_I_of_England)
