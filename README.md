@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 22**에 일어난 주요 사건들
+## 📅 과거 **December 23**에 일어난 주요 사건들
 
 ---
-**69년**
-- 베스파시아누스는 로마의 황제로 선포됩니다.그의 전임자인 비텔리우스(Vitellius)는 퇴위를 시도했으나 게모니아 계단에서 체포되어 살해되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vespasian)
+**484년**
+- Arian Vandal 왕국은 니케아 기독교에 대한 박해를 중단합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Arianism)
 
-**401년**
-- 교황 인노켄티우스 1세가 선출되었으며, 아버지의 뒤를 이어 교황직을 맡은 유일한 교황이 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Innocent_I)
+**558년**
+- 클로타 1세(Chlothar I)가 프랑크족의 왕으로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Chlothar_I)
 
-**856년**
-- 담간(Damghan) 지진: 페르시아 도시 담간(Damghan) 근처에서 발생한 지진으로 약 20만 명이 사망했으며, 이는 기록된 역사상 6번째로 치명적인 지진입니다.  [Wikipedia](https://en.wikipedia.org/wiki/856_Damghan_earthquake)
+**583년**
+- 마야 여왕 Yohl Ik'nal이 Palenque의 통치자로 즉위했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Yohl_Ik'nal)
 
-**880년**
-- 당 왕조의 동부 수도인 낙양은 시종 황제 통치 기간에 반군 지도자 황초에 의해 점령되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Luoyang)
+**962년**
+- 아랍-비잔틴 전쟁의 일부인 알레포 약탈: 미래의 황제 니케포루스 포카스 치하에서 비잔틴 군대가 알레포 시를 습격합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Sack_of_Aleppo_(962))
 
-**1135년**
-- 영국 왕 헨리 1세가 사망한 지 3주 후, 블루아의 스티븐이 왕위를 차지하고 개인적으로 영국 왕으로 즉위하면서 영국의 무정부 상태가 시작되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Henry_I_of_England)
+**1299년**
+- 일칸국의 통치자 가잔은 홈스 근처의 와디 알 카즈나다르 전투에서 시리아 침공에 반대하는 맘루크 군대를 격파합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Ilkhanate)
