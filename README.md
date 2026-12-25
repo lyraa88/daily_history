@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 24**에 일어난 주요 사건들
+## 📅 과거 **December 25**에 일어난 주요 사건들
 
 ---
-**502년**
-- 중국 황제 Xiao Yan은 Xiao Tong을 그의 후계자로 지명합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_of_China)
+**36년**
+- 동한의 광무제 군대는 우한의 지휘 하에 분리주의 성가 제국을 정복하고 중국을 통일합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Emperor_Guangwu)
 
-**640년**
-- 교황 요한 4세가 전임자가 선종한 지 몇 달 후에 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_John_IV)
+**274년**
+- Sol Invictus의 사원은 Aurelian 황제가 로마에 봉헌했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Temple_of_the_Sun_(Rome))
 
-**759년**
-- 당나라 시인 두보(Du Fu)는 동료 시인 페이디(Pei Di)의 초대를 받아 청두로 떠난다.  [Wikipedia](https://en.wikipedia.org/wiki/Tang_dynasty)
+**333년**
+- 로마 황제 콘스탄티누스 대제는 막내아들 콘스탄스를 카이사르로 승격시켰습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Constantine_the_Great)
 
-**971년**
-- 아인 샴스 전투(Battle of Ayn Shams): Jawhar 휘하의 파티마 왕조는 카이로 성문에서 카르마티아인들을 물리치고 이집트에 대한 첫 번째 카르마티아 침공을 종식시켰습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Ayn_Shams_(971))
+**336년**
+- 로마에서 처음으로 기록된 크리스마스 축하 표시.  [Wikipedia](https://en.wikipedia.org/wiki/Christmas)
 
-**1144년**
-- 십자군 에데사 카운티의 수도는 모술과 알레포의 아타베그인 이마드 앗 딘 젠기(Imad ad-Din Zengi)에게 넘어갔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Crusades)
+**350년**
+- 베트라니오는 나이소스(세르비아)에서 콘스탄티우스 2세를 만나 그의 제국 직함을 포기해야 한다.콘스탄티우스는 그에게 국가 연금을 받아 개인 시민으로 살 수 있도록 허용했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vetranio)
