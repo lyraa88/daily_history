@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 26**에 일어난 주요 사건들
+## 📅 과거 **December 27**에 일어난 주요 사건들
 
 ---
-**795년**
-- 교황 레오 3세의 선출.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Leo_III)
+**537년**
+- 콘스탄티노플의 두 번째 아야 소피아가 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Hagia_Sophia)
 
-**887년**
-- 베렝가리오 1세는 롬바르디아의 영주들에 의해 이탈리아의 왕으로 선출되었습니다.그는 파비아에서 롬바르디아의 철왕관을 받았습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Berengar_I_of_Italy)
+**1512년**
+- 스페인 왕실은 신세계의 원주민 인디언에 대한 정착민의 행동을 규율하는 부르고스 법을 제정합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Laws_of_Burgos)
 
-**1481년**
-- 베스트브룩 전투: 위트레흐트의 주교인 부르고뉴의 다비드(David of Burgundy)가 일으킨 4,000~5,000명의 군인으로 구성된 군대가 웨스트브룩 주민들의 학살에 대한 복수를 하려던 인근 위트레흐트 출신의 무장 폭도들을 공격합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Westbroek)
+**1521년**
+- 츠비카우의 선지자들이 비텐베르크에 도착하여 평화를 어지럽히고 묵시록을 설교합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Zwickau_prophets)
 
-**1704년**
-- 아난드푸르의 두 번째 전투: 아난드푸르의 두 번째 전투에서 아우랑제브의 두 장군인 와지르 칸(Wazir Khan)과 자베르다스트 칸(Zaberdast Khan)은 구루 고빈드 싱(Guru Gobind Singh)의 두 자녀, 조라와르 싱(8세), 파테 싱(5세)을 벽에 산 채로 묻어 처형했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Second_Battle_of_Anandpur)
+**1655년**
+- 제2차 북부 전쟁/대홍수: Częstochowa에 있는 Jasna Góra 수도원의 승려들이 한 달 동안 지속된 포위 공격을 성공적으로 막아냈습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Second_Northern_War)
 
-**1709년**
-- 조지 프리드리히 헨델의 오페라 아그리피나(Agrippina)가 베니스에서 초연되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Agrippina_(opera))
+**1657년**
+- 플러싱 항의(Flushing Remonstrance)는 북미 역사상 처음으로 종교의 자유가 기본권임을 분명히 밝혔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Flushing_Remonstrance)
