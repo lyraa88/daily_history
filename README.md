@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 27**에 일어난 주요 사건들
+## 📅 과거 **December 28**에 일어난 주요 사건들
 
 ---
-**537년**
-- 콘스탄티노플의 두 번째 아야 소피아가 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Hagia_Sophia)
+**418년**
+- 교황 선거가 시작되어 교황 보니파키우스 1세가 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Boniface_I)
 
-**1512년**
-- 스페인 왕실은 신세계의 원주민 인디언에 대한 정착민의 행동을 규율하는 부르고스 법을 제정합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Laws_of_Burgos)
+**457년**
+- 마조리아누스는 서로마 황제로 칭송받습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Majorian)
 
-**1521년**
-- 츠비카우의 선지자들이 비텐베르크에 도착하여 평화를 어지럽히고 묵시록을 설교합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Zwickau_prophets)
+**484년**
+- Alaric II는 그의 아버지 Euric의 뒤를 이어 Visigoths의 왕이되었습니다.그는 Aire-sur-l'Adour(남부 갈리아)에 수도를 세웠습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Alaric_II)
 
-**1655년**
-- 제2차 북부 전쟁/대홍수: Częstochowa에 있는 Jasna Góra 수도원의 승려들이 한 달 동안 지속된 포위 공격을 성공적으로 막아냈습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Second_Northern_War)
+**893년**
+- 아르메니아의 드빈(Dvin) 시가 지진으로 파괴되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/893_Dvin_earthquake)
 
-**1657년**
-- 플러싱 항의(Flushing Remonstrance)는 북미 역사상 처음으로 종교의 자유가 기본권임을 분명히 밝혔습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Flushing_Remonstrance)
+**1065년**
+- 웨스트민스터 사원에 있는 참회왕 에드워드의 로마네스크 양식의 수도원 교회가 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Edward_the_Confessor)
