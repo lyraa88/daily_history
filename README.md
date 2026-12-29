@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 28**에 일어난 주요 사건들
+## 📅 과거 **December 29**에 일어난 주요 사건들
 
 ---
-**418년**
-- 교황 선거가 시작되어 교황 보니파키우스 1세가 선출되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pope_Boniface_I)
+**1170년**
+- 캔터베리 대주교인 토마스 베켓(Thomas Becket)이 캔터베리 대성당에서 헨리 2세의 추종자들에 의해 암살당했습니다.그 후 그는 영국 성공회와 가톨릭 교회의 성인이자 순교자가 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Thomas_Becket)
 
-**457년**
-- 마조리아누스는 서로마 황제로 칭송받습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Majorian)
+**1503년**
+- 가리글리아노 전투(Battle of Garigliano)는 곤잘로 페르난데스 데 코르도바(Gonzalo Fernández de Córdoba)가 지휘하는 스페인군과 살루초 후작 루도비코 2세가 지휘하는 프랑스군 사이에 벌어진 전투입니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Garigliano_(1503))
 
-**484년**
-- Alaric II는 그의 아버지 Euric의 뒤를 이어 Visigoths의 왕이되었습니다.그는 Aire-sur-l'Adour(남부 갈리아)에 수도를 세웠습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Alaric_II)
+**1607년**
+- 존 스미스(John Smith)에 따르면, 포와탄 지도자 와훈세나카우(Wahunsenacawh)의 딸인 포카혼타스는 부족 지도자들이 그를 처형하려고 시도한 후 목숨을 살려달라고 간청하는데 성공했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/John_Smith_(explorer))
 
-**893년**
-- 아르메니아의 드빈(Dvin) 시가 지진으로 파괴되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/893_Dvin_earthquake)
+**1778년**
+- 미국 독립 전쟁: 아치볼드 캠벨 중령이 지휘하는 영국군이 로버트 하우 소장이 지휘하는 미군을 격파하고 조지아주 사바나의 항구 도시를 점령합니다.  [Wikipedia](https://en.wikipedia.org/wiki/American_Revolutionary_War)
 
-**1065년**
-- 웨스트민스터 사원에 있는 참회왕 에드워드의 로마네스크 양식의 수도원 교회가 봉헌되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Edward_the_Confessor)
+**1812년**
+- USS 컨스티튜션(USS Constitution)은 윌리엄 베인브리지(William Bainbridge) 선장의 지휘 하에 3시간의 전투 끝에 브라질 해안에서 HMS 자바(HMS Java)를 점령했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/USS_Constitution)
