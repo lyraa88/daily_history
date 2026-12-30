@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 29**에 일어난 주요 사건들
+## 📅 과거 **December 30**에 일어난 주요 사건들
 
 ---
-**1170년**
-- 캔터베리 대주교인 토마스 베켓(Thomas Becket)이 캔터베리 대성당에서 헨리 2세의 추종자들에 의해 암살당했습니다.그 후 그는 영국 성공회와 가톨릭 교회의 성인이자 순교자가 되었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Thomas_Becket)
+**534년**
+- 유스티니아누스 법전의 두 번째이자 마지막 판이 비잔틴 제국에서 발효됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Code_of_Justinian)
 
-**1503년**
-- 가리글리아노 전투(Battle of Garigliano)는 곤잘로 페르난데스 데 코르도바(Gonzalo Fernández de Córdoba)가 지휘하는 스페인군과 살루초 후작 루도비코 2세가 지휘하는 프랑스군 사이에 벌어진 전투입니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Garigliano_(1503))
+**999년**
+- 글렌마마 전투(Battle of Glenmama): 브라이언 보루(Brian Boru) 왕이 지휘하는 먼스터(Munster)와 미스(Meath)의 연합군은 아일랜드의 리온스 힐(Lyons Hill) 근처에서 렌스터(Leinster)와 더블린(Dublin)의 연합군을 대패했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Glenmama)
 
-**1607년**
-- 존 스미스(John Smith)에 따르면, 포와탄 지도자 와훈세나카우(Wahunsenacawh)의 딸인 포카혼타스는 부족 지도자들이 그를 처형하려고 시도한 후 목숨을 살려달라고 간청하는데 성공했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/John_Smith_(explorer))
+**1066년**
+- 그라나다 학살: 무슬림 폭도들이 그라나다의 왕궁을 습격하여 유대인 고관 조셉 이븐 나그렐라를 십자가에 못 박고 도시의 유대인 인구 대부분을 학살합니다.  [Wikipedia](https://en.wikipedia.org/wiki/1066_Granada_massacre)
 
-**1778년**
-- 미국 독립 전쟁: 아치볼드 캠벨 중령이 지휘하는 영국군이 로버트 하우 소장이 지휘하는 미군을 격파하고 조지아주 사바나의 항구 도시를 점령합니다.  [Wikipedia](https://en.wikipedia.org/wiki/American_Revolutionary_War)
+**1419년**
+- 백년전쟁: 라로셸 전투.  [Wikipedia](https://en.wikipedia.org/wiki/Hundred_Years'_War_(1415-53))
 
-**1812년**
-- USS 컨스티튜션(USS Constitution)은 윌리엄 베인브리지(William Bainbridge) 선장의 지휘 하에 3시간의 전투 끝에 브라질 해안에서 HMS 자바(HMS Java)를 점령했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/USS_Constitution)
+**1460년**
+- 장미 전쟁: 랭카스터군이 제3대 요크 공작을 죽이고 웨이크필드 전투에서 승리합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Wars_of_the_Roses)
