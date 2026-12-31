@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 30**에 일어난 주요 사건들
+## 📅 과거 **December 31**에 일어난 주요 사건들
 
 ---
-**534년**
-- 유스티니아누스 법전의 두 번째이자 마지막 판이 비잔틴 제국에서 발효됩니다.  [Wikipedia](https://en.wikipedia.org/wiki/Code_of_Justinian)
+**406년**
+- Vandals, Alans 및 Suebians는 라인강을 건너 갈리아 침공을 시작합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vandals)
 
-**999년**
-- 글렌마마 전투(Battle of Glenmama): 브라이언 보루(Brian Boru) 왕이 지휘하는 먼스터(Munster)와 미스(Meath)의 연합군은 아일랜드의 리온스 힐(Lyons Hill) 근처에서 렌스터(Leinster)와 더블린(Dublin)의 연합군을 대패했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Glenmama)
+**535년**
+- 비잔틴 장군 벨리사리우스는 시칠리아 정복을 완료하고 팔레르모(파노르모스)의 고딕 수비대를 격파하고 그 해의 영사직을 종료합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Empire)
 
-**1066년**
-- 그라나다 학살: 무슬림 폭도들이 그라나다의 왕궁을 습격하여 유대인 고관 조셉 이븐 나그렐라를 십자가에 못 박고 도시의 유대인 인구 대부분을 학살합니다.  [Wikipedia](https://en.wikipedia.org/wiki/1066_Granada_massacre)
+**870년**
+- 잉글필드 전투: 바이킹이 버크셔의 ealdorman Æthelwulf와 충돌합니다.침략자들은 레딩(East Anglia)으로 다시 쫓겨납니다.많은 덴마크인이 죽었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Englefield)
 
-**1419년**
-- 백년전쟁: 라로셸 전투.  [Wikipedia](https://en.wikipedia.org/wiki/Hundred_Years'_War_(1415-53))
+**1105년**
+- 신성 로마 황제 하인리히 4세는 잉겔하임에서 그의 아들 하인리히 5세에게 양위되어야 합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Holy_Roman_Emperor)
 
-**1460년**
-- 장미 전쟁: 랭카스터군이 제3대 요크 공작을 죽이고 웨이크필드 전투에서 승리합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Wars_of_the_Roses)
+**1225년**
+- 베트남의 리 왕조는 216년 만에 마지막 리 군주 리 치에우 호앙의 남편인 소년 황제 쩐 타이 통이 즉위하면서 쩐 왕조가 시작되면서 끝났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Lý_dynasty)
