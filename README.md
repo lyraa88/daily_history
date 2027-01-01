@@ -7,20 +7,20 @@
 
 ---
 
-## 📅 과거 **December 31**에 일어난 주요 사건들
+## 📅 과거 **January 1**에 일어난 주요 사건들
 
 ---
-**406년**
-- Vandals, Alans 및 Suebians는 라인강을 건너 갈리아 침공을 시작합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Vandals)
+**153 BC년**
+- 처음으로 로마 영사는 1월 1일부터 임기를 시작합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Roman_consul)
 
-**535년**
-- 비잔틴 장군 벨리사리우스는 시칠리아 정복을 완료하고 팔레르모(파노르모스)의 고딕 수비대를 격파하고 그 해의 영사직을 종료합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Byzantine_Empire)
+**45 BC년**
+- 율리우스력은 로마공화국의 시민 달력으로 시행되며 1월 1일을 새해의 새로운 날짜로 설정합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Julian_calendar)
 
-**870년**
-- 잉글필드 전투: 바이킹이 버크셔의 ealdorman Æthelwulf와 충돌합니다.침략자들은 레딩(East Anglia)으로 다시 쫓겨납니다.많은 덴마크인이 죽었습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Englefield)
+**42 BC년**
+- 로마 원로원은 사후에 율리우스 카이사르를 신격화했습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Roman_Senate)
 
-**1105년**
-- 신성 로마 황제 하인리히 4세는 잉겔하임에서 그의 아들 하인리히 5세에게 양위되어야 합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Holy_Roman_Emperor)
+**193년**
+- 원로원은 콤모두스의 뒤를 이어 로마 황제가 되기 위해 그의 의지에 반하여 페르티낙스를 선택합니다.  [Wikipedia](https://en.wikipedia.org/wiki/Pertinax)
 
-**1225년**
-- 베트남의 리 왕조는 216년 만에 마지막 리 군주 리 치에우 호앙의 남편인 소년 황제 쩐 타이 통이 즉위하면서 쩐 왕조가 시작되면서 끝났습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Lý_dynasty)
+**404년**
+- 성 텔레마코스는 로마 원형극장에서 검투사의 싸움을 막으려다 군중에 의해 돌에 맞아 죽는다.이 행위는 검투사 싸움을 역사적인 금지령으로 선포한 기독교 황제 호노리우스에게 깊은 인상을 남겼습니다.  [Wikipedia](https://en.wikipedia.org/wiki/Saint_Telemachus)
